@@ -1,0 +1,26 @@
+﻿# Python
+venv/
+env/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Security
+.env
+
+# Flutter / Dart
+app/.dart_tool/
+app/build/
+app/.pub-cache/
+app/.pub/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+
+# Temporary logs
+*.log
+app/*.log
+
+# IDEs / OS
+.vscode/
+.idea/
+.DS_Store
